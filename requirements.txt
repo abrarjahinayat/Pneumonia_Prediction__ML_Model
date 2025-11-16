@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+matplotlib
+flask
+tensorflow>=2.11
+opencv-python
+Pillow
